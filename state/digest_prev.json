@@ -16,12 +16,12 @@
   "since": "2026-11-27"
  },
  "ASTER": {
-  "verdict": "LONG",
-  "since": "2026-11-28"
+  "verdict": "SHORT",
+  "since": "2026-11-29"
  },
  "MORPHO": {
-  "verdict": "SHORT",
-  "since": "2026-11-26"
+  "verdict": "LONG",
+  "since": "2026-11-29"
  },
  "TAO": {
   "verdict": "LONG",
@@ -29,10 +29,6 @@
  },
  "ONDO": {
   "verdict": "LONG",
-  "since": "2026-11-28"
- },
- "LIT": {
-  "verdict": "SHORT",
   "since": "2026-11-28"
  }
 }
