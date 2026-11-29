@@ -1,9 +1,9 @@
 {
  "BTC": {
   "last_verdict": "LONG",
-  "last_action_verdict": "LONG",
+  "last_action_verdict": null,
   "last_alert_ts": "2026-11-29T17:01:11.248561+00:00",
-  "last_change_ts": "2026-11-29T17:01:11.248561+00:00"
+  "last_change_ts": "2026-11-29T21:46:31.335844+00:00"
  },
  "ETH": {
   "last_verdict": "LONG",
@@ -43,15 +43,15 @@
  },
  "TAO": {
   "last_verdict": "LONG",
-  "last_action_verdict": "LONG",
+  "last_action_verdict": null,
   "last_alert_ts": "2026-11-29T17:01:11.248561+00:00",
-  "last_change_ts": "2026-11-29T17:01:11.248561+00:00"
+  "last_change_ts": "2026-11-29T21:46:31.335844+00:00"
  },
  "ONDO": {
   "last_verdict": "LONG",
-  "last_action_verdict": "LONG",
+  "last_action_verdict": null,
   "last_alert_ts": "2026-11-29T17:01:11.248561+00:00",
-  "last_change_ts": "2026-11-29T17:01:11.248561+00:00"
+  "last_change_ts": "2026-11-29T21:46:31.335844+00:00"
  },
  "LIT": {
   "last_verdict": "WAIT",
