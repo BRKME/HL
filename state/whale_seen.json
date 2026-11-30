@@ -3,12 +3,6 @@
     {
       "rule": "WHALE_NEW_OPEN",
       "whale": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-      "coin": "BTC",
-      "ts": 1795914068
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
-      "whale": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
       "coin": "ETH",
       "ts": 1795956931
     },
@@ -101,6 +95,18 @@
       "whale": "0x3440f23a87f1950e7a88cd248fd270e92d1132c5",
       "coin": "HYPE",
       "ts": 1795991237
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
+      "coin": "ETH",
+      "ts": 1796018482
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
+      "coin": "HYPE",
+      "ts": 1796018482
     }
   ]
 }
