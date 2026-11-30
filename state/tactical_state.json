@@ -1,12 +1,12 @@
 {
  "BTC": {
-  "last_verdict": "LONG",
+  "last_verdict": "WAIT",
   "last_action_verdict": null,
   "last_alert_ts": "2026-11-29T17:01:11.248561+00:00",
   "last_change_ts": "2026-11-29T21:46:31.335844+00:00"
  },
  "ETH": {
-  "last_verdict": "LONG",
+  "last_verdict": "WAIT",
   "last_action_verdict": "LONG",
   "last_alert_ts": "2026-11-26T00:32:52.080665+00:00",
   "last_change_ts": "2026-11-27T22:48:09.301987+00:00"
@@ -30,28 +30,28 @@
   "last_change_ts": "2026-11-26T00:32:52.080665+00:00"
  },
  "ASTER": {
-  "last_verdict": "SHORT",
+  "last_verdict": "WAIT",
   "last_action_verdict": "SHORT",
   "last_alert_ts": "2026-11-26T00:32:52.080665+00:00",
   "last_change_ts": "2026-11-26T00:32:52.080665+00:00"
  },
  "MORPHO": {
-  "last_verdict": "SHORT",
+  "last_verdict": "WAIT",
   "last_action_verdict": "SHORT",
   "last_alert_ts": "2026-11-26T00:32:52.080665+00:00",
   "last_change_ts": "2026-11-26T00:32:52.080665+00:00"
  },
  "TAO": {
-  "last_verdict": "LONG",
-  "last_action_verdict": null,
-  "last_alert_ts": "2026-11-29T17:01:11.248561+00:00",
-  "last_change_ts": "2026-11-29T21:46:31.335844+00:00"
+  "last_verdict": "SHORT",
+  "last_action_verdict": "SHORT",
+  "last_alert_ts": "2026-11-30T11:57:47.487577+00:00",
+  "last_change_ts": "2026-11-30T11:57:47.487577+00:00"
  },
  "ONDO": {
-  "last_verdict": "LONG",
-  "last_action_verdict": null,
-  "last_alert_ts": "2026-11-29T17:01:11.248561+00:00",
-  "last_change_ts": "2026-11-29T21:46:31.335844+00:00"
+  "last_verdict": "SHORT",
+  "last_action_verdict": "SHORT",
+  "last_alert_ts": "2026-11-30T11:57:47.487577+00:00",
+  "last_change_ts": "2026-11-30T11:57:47.487577+00:00"
  },
  "LIT": {
   "last_verdict": "WAIT",
