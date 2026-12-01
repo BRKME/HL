@@ -1,18 +1,18 @@
 {
  "BTC": {
-  "last_verdict": "WAIT",
-  "last_action_verdict": null,
-  "last_alert_ts": "2026-11-29T17:01:11.248561+00:00",
-  "last_change_ts": "2026-11-29T21:46:31.335844+00:00"
+  "last_verdict": "SHORT",
+  "last_action_verdict": "SHORT",
+  "last_alert_ts": "2026-12-01T02:46:47.561325+00:00",
+  "last_change_ts": "2026-12-01T02:46:47.561325+00:00"
  },
  "ETH": {
-  "last_verdict": "WAIT",
-  "last_action_verdict": "LONG",
-  "last_alert_ts": "2026-11-26T00:32:52.080665+00:00",
-  "last_change_ts": "2026-11-27T22:48:09.301987+00:00"
+  "last_verdict": "SHORT",
+  "last_action_verdict": "SHORT",
+  "last_alert_ts": "2026-12-01T02:46:47.561325+00:00",
+  "last_change_ts": "2026-12-01T02:46:47.561325+00:00"
  },
  "ZEC": {
-  "last_verdict": "SHORT",
+  "last_verdict": "WAIT",
   "last_action_verdict": "SHORT",
   "last_alert_ts": "2026-11-26T00:32:52.080665+00:00",
   "last_change_ts": "2026-11-26T00:32:52.080665+00:00"
@@ -24,19 +24,19 @@
   "last_change_ts": "2026-11-28T13:01:27.386555+00:00"
  },
  "HYPE": {
-  "last_verdict": "SHORT",
+  "last_verdict": "WAIT",
   "last_action_verdict": "SHORT",
   "last_alert_ts": "2026-11-26T00:32:52.080665+00:00",
   "last_change_ts": "2026-11-26T00:32:52.080665+00:00"
  },
  "ASTER": {
-  "last_verdict": "WAIT",
+  "last_verdict": "SHORT",
   "last_action_verdict": "SHORT",
   "last_alert_ts": "2026-11-26T00:32:52.080665+00:00",
   "last_change_ts": "2026-11-26T00:32:52.080665+00:00"
  },
  "MORPHO": {
-  "last_verdict": "WAIT",
+  "last_verdict": "SHORT",
   "last_action_verdict": "SHORT",
   "last_alert_ts": "2026-11-26T00:32:52.080665+00:00",
   "last_change_ts": "2026-11-26T00:32:52.080665+00:00"
