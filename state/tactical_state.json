@@ -1,12 +1,12 @@
 {
  "BTC": {
-  "last_verdict": "SHORT",
+  "last_verdict": "WAIT",
   "last_action_verdict": "SHORT",
   "last_alert_ts": "2026-12-01T02:46:47.561325+00:00",
   "last_change_ts": "2026-12-01T02:46:47.561325+00:00"
  },
  "ETH": {
-  "last_verdict": "SHORT",
+  "last_verdict": "WAIT",
   "last_action_verdict": "SHORT",
   "last_alert_ts": "2026-12-01T02:46:47.561325+00:00",
   "last_change_ts": "2026-12-01T02:46:47.561325+00:00"
@@ -24,7 +24,7 @@
   "last_change_ts": "2026-11-28T13:01:27.386555+00:00"
  },
  "HYPE": {
-  "last_verdict": "WAIT",
+  "last_verdict": "SHORT",
   "last_action_verdict": "SHORT",
   "last_alert_ts": "2026-11-26T00:32:52.080665+00:00",
   "last_change_ts": "2026-11-26T00:32:52.080665+00:00"
