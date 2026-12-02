@@ -1,8 +1,9 @@
 {
  "last_regime": "BEAR",
  "flip_streak": {
-  "LIT": 5,
-  "ZEC": 1,
-  "HYPE": 1
+  "LIT": 6,
+  "ZEC": 2,
+  "BTC": 1,
+  "ETH": 1
  }
 }
