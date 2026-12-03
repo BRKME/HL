@@ -1,6 +1,10 @@
 {
- "HYPE": {
+ "ZEC": {
   "verdict": "SHORT",
-  "since": "2026-12-02"
+  "since": "2026-12-03"
+ },
+ "LIT": {
+  "verdict": "SHORT",
+  "since": "2026-12-03"
  }
 }
