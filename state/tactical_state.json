@@ -31,9 +31,9 @@
  },
  "ASTER": {
   "last_verdict": "LONG",
-  "last_action_verdict": "LONG",
+  "last_action_verdict": null,
   "last_alert_ts": "2026-12-04T21:02:55.567420+00:00",
-  "last_change_ts": "2026-12-04T21:02:55.567420+00:00"
+  "last_change_ts": "2026-12-05T00:59:34.669334+00:00"
  },
  "MORPHO": {
   "last_verdict": "SHORT",
@@ -49,14 +49,14 @@
  },
  "ONDO": {
   "last_verdict": "LONG",
-  "last_action_verdict": "LONG",
+  "last_action_verdict": null,
   "last_alert_ts": "2026-12-04T21:02:55.567420+00:00",
-  "last_change_ts": "2026-12-04T21:02:55.567420+00:00"
+  "last_change_ts": "2026-12-05T00:59:34.669334+00:00"
  },
  "LIT": {
   "last_verdict": "LONG",
-  "last_action_verdict": "LONG",
+  "last_action_verdict": null,
   "last_alert_ts": "2026-12-04T21:02:55.567420+00:00",
-  "last_change_ts": "2026-12-04T21:02:55.567420+00:00"
+  "last_change_ts": "2026-12-05T00:59:34.669334+00:00"
  }
 }
