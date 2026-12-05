@@ -7,17 +7,21 @@
   "verdict": "LONG",
   "since": "2026-12-04"
  },
+ "NEAR": {
+  "verdict": "LONG",
+  "since": "2026-12-05"
+ },
  "HYPE": {
-  "verdict": "SHORT",
-  "since": "2026-12-04"
+  "verdict": "LONG",
+  "since": "2026-12-05"
  },
  "ASTER": {
   "verdict": "LONG",
   "since": "2026-12-04"
  },
  "MORPHO": {
-  "verdict": "SHORT",
-  "since": "2026-12-04"
+  "verdict": "LONG",
+  "since": "2026-12-05"
  },
  "TAO": {
   "verdict": "LONG",
@@ -28,7 +32,7 @@
   "since": "2026-12-04"
  },
  "LIT": {
-  "verdict": "SHORT",
-  "since": "2026-12-03"
+  "verdict": "LONG",
+  "since": "2026-12-05"
  }
 }
