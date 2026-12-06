@@ -2,12 +2,6 @@
   "entries": [
     {
       "rule": "WHALE_NEW_OPEN",
-      "whale": "0xd4c1f7e8d876c4749228d515473d36f919583d1d",
-      "coin": "BTC",
-      "ts": 1796489246
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
       "whale": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
       "coin": "ETH",
       "ts": 1796520446
@@ -113,6 +107,18 @@
       "whale": "0xceec48581b3145a575508719f45da07dc57fa7ce",
       "coin": "HYPE",
       "ts": 1796561501
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5",
+      "coin": "BTC",
+      "ts": 1796596632
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xbcd420d13362532756c968f663f96ba95e240dd2",
+      "coin": "BTC",
+      "ts": 1796596632
     }
   ]
 }
