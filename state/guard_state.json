@@ -2,8 +2,6 @@
  "last_regime": "TRANSITION",
  "flip_streak": {
   "BTC": 2,
-  "ETH": 2,
-  "ZEC": 4,
-  "NEAR": 4
+  "NEAR": 5
  }
 }
