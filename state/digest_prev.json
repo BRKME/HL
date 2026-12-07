@@ -7,9 +7,17 @@
   "verdict": "LONG",
   "since": "2026-12-04"
  },
- "HYPE": {
+ "ZEC": {
   "verdict": "SHORT",
-  "since": "2026-12-06"
+  "since": "2026-12-07"
+ },
+ "NEAR": {
+  "verdict": "LONG",
+  "since": "2026-12-07"
+ },
+ "HYPE": {
+  "verdict": "LONG",
+  "since": "2026-12-07"
  },
  "ASTER": {
   "verdict": "SHORT",
@@ -28,7 +36,7 @@
   "since": "2026-12-04"
  },
  "LIT": {
-  "verdict": "SHORT",
-  "since": "2026-12-06"
+  "verdict": "LONG",
+  "since": "2026-12-07"
  }
 }
