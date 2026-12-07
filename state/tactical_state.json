@@ -37,15 +37,15 @@
  },
  "MORPHO": {
   "last_verdict": "LONG",
-  "last_action_verdict": null,
-  "last_alert_ts": "2026-12-06T21:59:18.608680+00:00",
-  "last_change_ts": "2026-12-07T03:31:39.777378+00:00"
+  "last_action_verdict": "LONG",
+  "last_alert_ts": "2026-12-07T15:53:35.123108+00:00",
+  "last_change_ts": "2026-12-07T15:53:35.123108+00:00"
  },
  "TAO": {
-  "last_verdict": "LONG",
-  "last_action_verdict": "LONG",
-  "last_alert_ts": "2026-12-06T13:46:58.727639+00:00",
-  "last_change_ts": "2026-12-06T21:59:18.608680+00:00"
+  "last_verdict": "SHORT",
+  "last_action_verdict": "SHORT",
+  "last_alert_ts": "2026-12-07T15:53:35.123108+00:00",
+  "last_change_ts": "2026-12-07T15:53:35.123108+00:00"
  },
  "ONDO": {
   "last_verdict": "LONG",
