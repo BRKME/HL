@@ -36,10 +36,10 @@
   "last_change_ts": "2026-12-05T21:57:30.963662+00:00"
  },
  "MORPHO": {
-  "last_verdict": "SHORT",
-  "last_action_verdict": "SHORT",
-  "last_alert_ts": "2026-12-08T05:15:52.683721+00:00",
-  "last_change_ts": "2026-12-08T05:15:52.683721+00:00"
+  "last_verdict": "LONG",
+  "last_action_verdict": "LONG",
+  "last_alert_ts": "2026-12-08T18:52:47.541554+00:00",
+  "last_change_ts": "2026-12-08T18:52:47.541554+00:00"
  },
  "TAO": {
   "last_verdict": "SHORT",
