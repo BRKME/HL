@@ -18,7 +18,7 @@
   "last_change_ts": "2026-11-26T00:32:52.080665+00:00"
  },
  "NEAR": {
-  "last_verdict": "WAIT",
+  "last_verdict": "LONG",
   "last_action_verdict": "LONG",
   "last_alert_ts": "2026-12-05T03:42:20.457597+00:00",
   "last_change_ts": "2026-12-05T03:42:20.457597+00:00"
@@ -42,10 +42,10 @@
   "last_change_ts": "2026-12-08T18:52:47.541554+00:00"
  },
  "TAO": {
-  "last_verdict": "SHORT",
-  "last_action_verdict": "SHORT",
-  "last_alert_ts": "2026-12-07T15:53:35.123108+00:00",
-  "last_change_ts": "2026-12-07T15:53:35.123108+00:00"
+  "last_verdict": "LONG",
+  "last_action_verdict": "LONG",
+  "last_alert_ts": "2026-12-09T04:55:29.479584+00:00",
+  "last_change_ts": "2026-12-09T04:55:29.479584+00:00"
  },
  "ONDO": {
   "last_verdict": "LONG",
@@ -54,9 +54,9 @@
   "last_change_ts": "2026-12-06T03:21:00.087339+00:00"
  },
  "LIT": {
-  "last_verdict": "SHORT",
-  "last_action_verdict": "SHORT",
-  "last_alert_ts": "2026-12-05T13:33:35.515569+00:00",
-  "last_change_ts": "2026-12-05T13:33:35.515569+00:00"
+  "last_verdict": "LONG",
+  "last_action_verdict": "LONG",
+  "last_alert_ts": "2026-12-09T04:55:29.479584+00:00",
+  "last_change_ts": "2026-12-09T04:55:29.479584+00:00"
  }
 }
