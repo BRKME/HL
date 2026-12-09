@@ -1,19 +1,23 @@
 {
  "BTC": {
-  "verdict": "LONG",
-  "since": "2026-12-04"
+  "verdict": "SHORT",
+  "since": "2026-12-09"
  },
  "ETH": {
-  "verdict": "LONG",
-  "since": "2026-12-04"
+  "verdict": "SHORT",
+  "since": "2026-12-09"
  },
  "ZEC": {
   "verdict": "SHORT",
   "since": "2026-12-07"
  },
- "HYPE": {
+ "NEAR": {
   "verdict": "LONG",
-  "since": "2026-12-07"
+  "since": "2026-12-09"
+ },
+ "HYPE": {
+  "verdict": "SHORT",
+  "since": "2026-12-09"
  },
  "ASTER": {
   "verdict": "SHORT",
