@@ -42,10 +42,10 @@
   "last_change_ts": "2026-12-10T10:33:19.661306+00:00"
  },
  "TAO": {
-  "last_verdict": "SHORT",
-  "last_action_verdict": "SHORT",
-  "last_alert_ts": "2026-12-10T10:33:19.661306+00:00",
-  "last_change_ts": "2026-12-10T10:33:19.661306+00:00"
+  "last_verdict": "LONG",
+  "last_action_verdict": "LONG",
+  "last_alert_ts": "2026-12-11T06:00:03.101067+00:00",
+  "last_change_ts": "2026-12-11T06:00:03.101067+00:00"
  },
  "ONDO": {
   "last_verdict": "LONG",
