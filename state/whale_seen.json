@@ -3,42 +3,6 @@
     {
       "rule": "WHALE_FLIP",
       "whale": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
-      "coin": "HYPE",
-      "ts": 1796929936
-    },
-    {
-      "rule": "WHALE_FLIP",
-      "whale": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
-      "coin": "HYPE",
-      "ts": 1796929936
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
-      "whale": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
-      "coin": "HYPE",
-      "ts": 1796929936
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
-      "whale": "0x6859da14835424957a1e6b397d8026b1d9ff7e1e",
-      "coin": "BTC",
-      "ts": 1796929936
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
-      "whale": "0xaeaab54bbf65bfd6efed7d2eb68372298e3c2416",
-      "coin": "ZEC",
-      "ts": 1796929936
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
-      "whale": "0xceec48581b3145a575508719f45da07dc57fa7ce",
-      "coin": "HYPE",
-      "ts": 1796929936
-    },
-    {
-      "rule": "WHALE_FLIP",
-      "whale": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
       "coin": "ETH",
       "ts": 1796983074
     },
@@ -119,6 +83,54 @@
       "whale": "0xdf6097a9e585e3d72556d19fa147562ffef5d3c7",
       "coin": "HYPE",
       "ts": 1796983074
+    },
+    {
+      "rule": "WHALE_FLIP",
+      "whale": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
+      "coin": "BTC",
+      "ts": 1797051716
+    },
+    {
+      "rule": "WHALE_FLIP",
+      "whale": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
+      "coin": "BTC",
+      "ts": 1797051716
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0x7fdafde5cfb5465924316eced2d3715494c517d1",
+      "coin": "ZEC",
+      "ts": 1797051716
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d",
+      "coin": "BTC",
+      "ts": 1797051716
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+      "coin": "HYPE",
+      "ts": 1797051716
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+      "coin": "BTC",
+      "ts": 1797051716
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xd4c1f7e8d876c4749228d515473d36f919583d1d",
+      "coin": "BTC",
+      "ts": 1797051716
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xceec48581b3145a575508719f45da07dc57fa7ce",
+      "coin": "HYPE",
+      "ts": 1797051716
     }
   ]
 }
