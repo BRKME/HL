@@ -19,9 +19,9 @@
  },
  "NEAR": {
   "last_verdict": "LONG",
-  "last_action_verdict": "LONG",
+  "last_action_verdict": null,
   "last_alert_ts": "2026-12-13T06:31:09.611905+00:00",
-  "last_change_ts": "2026-12-13T06:31:09.611905+00:00"
+  "last_change_ts": "2026-12-13T23:49:25.597244+00:00"
  },
  "HYPE": {
   "last_verdict": "SHORT",
@@ -49,9 +49,9 @@
  },
  "ONDO": {
   "last_verdict": "LONG",
-  "last_action_verdict": "LONG",
+  "last_action_verdict": null,
   "last_alert_ts": "2026-12-13T06:31:09.611905+00:00",
-  "last_change_ts": "2026-12-13T06:31:09.611905+00:00"
+  "last_change_ts": "2026-12-13T23:49:25.597244+00:00"
  },
  "LIT": {
   "last_verdict": "SHORT",
