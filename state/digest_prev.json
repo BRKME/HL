@@ -8,8 +8,8 @@
   "since": "2026-12-09"
  },
  "ZEC": {
-  "verdict": "SHORT",
-  "since": "2026-12-07"
+  "verdict": "LONG",
+  "since": "2026-12-14"
  },
  "NEAR": {
   "verdict": "LONG",
@@ -28,8 +28,8 @@
   "since": "2026-12-08"
  },
  "TAO": {
-  "verdict": "SHORT",
-  "since": "2026-12-12"
+  "verdict": "LONG",
+  "since": "2026-12-14"
  },
  "ONDO": {
   "verdict": "LONG",
