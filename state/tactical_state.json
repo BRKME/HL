@@ -1,9 +1,9 @@
 {
  "BTC": {
-  "last_verdict": "SHORT",
-  "last_action_verdict": "SHORT",
+  "last_verdict": "LONG",
+  "last_action_verdict": "LONG",
   "last_alert_ts": "2026-12-09T21:27:02.157770+00:00",
-  "last_change_ts": "2026-12-11T23:47:08.094551+00:00"
+  "last_change_ts": "2026-12-15T12:52:46.311232+00:00"
  },
  "ETH": {
   "last_verdict": "SHORT",
@@ -18,16 +18,16 @@
   "last_change_ts": "2026-11-26T00:32:52.080665+00:00"
  },
  "NEAR": {
-  "last_verdict": "LONG",
-  "last_action_verdict": null,
-  "last_alert_ts": "2026-12-14T14:37:19.566850+00:00",
-  "last_change_ts": "2026-12-15T11:30:02.621258+00:00"
+  "last_verdict": "SHORT",
+  "last_action_verdict": "SHORT",
+  "last_alert_ts": "2026-12-15T12:52:46.311232+00:00",
+  "last_change_ts": "2026-12-15T12:52:46.311232+00:00"
  },
  "HYPE": {
-  "last_verdict": "LONG",
-  "last_action_verdict": "LONG",
-  "last_alert_ts": "2026-12-05T21:57:30.963662+00:00",
-  "last_change_ts": "2026-12-14T14:37:19.566850+00:00"
+  "last_verdict": "SHORT",
+  "last_action_verdict": "SHORT",
+  "last_alert_ts": "2026-12-15T12:52:46.311232+00:00",
+  "last_change_ts": "2026-12-15T12:52:46.311232+00:00"
  },
  "ASTER": {
   "last_verdict": "SHORT",
@@ -49,14 +49,14 @@
  },
  "ONDO": {
   "last_verdict": "LONG",
-  "last_action_verdict": null,
-  "last_alert_ts": "2026-12-14T14:37:19.566850+00:00",
-  "last_change_ts": "2026-12-15T11:30:02.621258+00:00"
+  "last_action_verdict": "LONG",
+  "last_alert_ts": "2026-12-15T12:52:46.311232+00:00",
+  "last_change_ts": "2026-12-15T12:52:46.311232+00:00"
  },
  "LIT": {
-  "last_verdict": "SHORT",
-  "last_action_verdict": "SHORT",
-  "last_alert_ts": "2026-12-13T06:31:09.611905+00:00",
-  "last_change_ts": "2026-12-13T06:31:09.611905+00:00"
+  "last_verdict": "LONG",
+  "last_action_verdict": "LONG",
+  "last_alert_ts": "2026-12-15T12:52:46.311232+00:00",
+  "last_change_ts": "2026-12-15T12:52:46.311232+00:00"
  }
 }
