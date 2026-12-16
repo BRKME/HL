@@ -6,13 +6,13 @@
   "last_change_ts": "2026-12-15T12:52:46.311232+00:00"
  },
  "ETH": {
-  "last_verdict": "SHORT",
-  "last_action_verdict": "SHORT",
+  "last_verdict": "LONG",
+  "last_action_verdict": "LONG",
   "last_alert_ts": "2026-12-09T21:27:02.157770+00:00",
-  "last_change_ts": "2026-12-09T21:27:02.157770+00:00"
+  "last_change_ts": "2026-12-16T19:01:08.396410+00:00"
  },
  "ZEC": {
-  "last_verdict": "LONG",
+  "last_verdict": "SHORT",
   "last_action_verdict": null,
   "last_alert_ts": "2026-12-16T07:04:36.015622+00:00",
   "last_change_ts": "2026-12-16T17:16:32.407440+00:00"
@@ -54,7 +54,7 @@
   "last_change_ts": "2026-12-16T17:16:32.407440+00:00"
  },
  "LIT": {
-  "last_verdict": "LONG",
+  "last_verdict": "SHORT",
   "last_action_verdict": null,
   "last_alert_ts": "2026-12-16T07:04:36.015622+00:00",
   "last_change_ts": "2026-12-16T17:16:32.407440+00:00"
