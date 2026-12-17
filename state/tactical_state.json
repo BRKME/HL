@@ -19,9 +19,9 @@
  },
  "NEAR": {
   "last_verdict": "SHORT",
-  "last_action_verdict": null,
-  "last_alert_ts": "2026-12-17T01:29:10.528895+00:00",
-  "last_change_ts": "2026-12-17T05:55:26.992495+00:00"
+  "last_action_verdict": "SHORT",
+  "last_alert_ts": "2026-12-17T16:45:05.499663+00:00",
+  "last_change_ts": "2026-12-17T16:45:05.499663+00:00"
  },
  "HYPE": {
   "last_verdict": "SHORT",
@@ -48,15 +48,15 @@
   "last_change_ts": "2026-12-12T14:56:59.637166+00:00"
  },
  "ONDO": {
-  "last_verdict": "LONG",
-  "last_action_verdict": null,
-  "last_alert_ts": "2026-12-17T01:29:10.528895+00:00",
-  "last_change_ts": "2026-12-17T05:55:26.992495+00:00"
+  "last_verdict": "SHORT",
+  "last_action_verdict": "SHORT",
+  "last_alert_ts": "2026-12-17T16:45:05.499663+00:00",
+  "last_change_ts": "2026-12-17T16:45:05.499663+00:00"
  },
  "LIT": {
   "last_verdict": "SHORT",
-  "last_action_verdict": null,
-  "last_alert_ts": "2026-12-17T01:29:10.528895+00:00",
-  "last_change_ts": "2026-12-17T05:55:26.992495+00:00"
+  "last_action_verdict": "SHORT",
+  "last_alert_ts": "2026-12-17T16:45:05.499663+00:00",
+  "last_change_ts": "2026-12-17T16:45:05.499663+00:00"
  }
 }
