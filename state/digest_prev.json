@@ -1,15 +1,15 @@
 {
  "BTC": {
-  "verdict": "LONG",
-  "since": "2026-12-16"
+  "verdict": "SHORT",
+  "since": "2026-12-17"
  },
  "ETH": {
   "verdict": "SHORT",
   "since": "2026-12-09"
  },
  "ZEC": {
-  "verdict": "LONG",
-  "since": "2026-12-14"
+  "verdict": "SHORT",
+  "since": "2026-12-17"
  },
  "NEAR": {
   "verdict": "LONG",
@@ -28,8 +28,8 @@
   "since": "2026-12-08"
  },
  "TAO": {
-  "verdict": "LONG",
-  "since": "2026-12-14"
+  "verdict": "SHORT",
+  "since": "2026-12-17"
  },
  "ONDO": {
   "verdict": "LONG",
