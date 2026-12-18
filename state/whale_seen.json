@@ -2,42 +2,6 @@
   "entries": [
     {
       "rule": "WHALE_NEW_OPEN",
-      "whale": "0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d",
-      "coin": "ETH",
-      "ts": 1797519062
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
-      "whale": "0xca4903c207a0df58bf37d4bc8bbc5210726f53c8",
-      "coin": "ETH",
-      "ts": 1797519062
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
-      "whale": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-      "coin": "ETH",
-      "ts": 1797519062
-    },
-    {
-      "rule": "WHALE_FLIP",
-      "whale": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
-      "coin": "BTC",
-      "ts": 1797519062
-    },
-    {
-      "rule": "WHALE_FLIP",
-      "whale": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
-      "coin": "BTC",
-      "ts": 1797519062
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
-      "whale": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
-      "coin": "BTC",
-      "ts": 1797519062
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
       "whale": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
       "coin": "ETH",
       "ts": 1797538554
@@ -119,6 +83,60 @@
       "whale": "0xd4c1f7e8d876c4749228d515473d36f919583d1d",
       "coin": "BTC",
       "ts": 1797589112
+    },
+    {
+      "rule": "WHALE_CLUSTER",
+      "whale": "",
+      "coin": "ETH",
+      "ts": 1797614510
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d",
+      "coin": "ETH",
+      "ts": 1797614510
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xca4903c207a0df58bf37d4bc8bbc5210726f53c8",
+      "coin": "ETH",
+      "ts": 1797614510
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+      "coin": "ETH",
+      "ts": 1797614510
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+      "coin": "ETH",
+      "ts": 1797614510
+    },
+    {
+      "rule": "WHALE_FLIP",
+      "whale": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
+      "coin": "BTC",
+      "ts": 1797614510
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xaeaab54bbf65bfd6efed7d2eb68372298e3c2416",
+      "coin": "BTC",
+      "ts": 1797614510
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+      "coin": "BTC",
+      "ts": 1797614510
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xaf0fdd39e5d92499b0ed9f68693da99c0ec1e92e",
+      "coin": "BTC",
+      "ts": 1797614510
     }
   ]
 }
