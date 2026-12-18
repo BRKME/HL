@@ -2,36 +2,6 @@
   "entries": [
     {
       "rule": "WHALE_NEW_OPEN",
-      "whale": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
-      "coin": "ETH",
-      "ts": 1797482109
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
-      "whale": "0xd4c1f7e8d876c4749228d515473d36f919583d1d",
-      "coin": "ETH",
-      "ts": 1797482109
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
-      "whale": "0x27c9fa86c91b84ddfa15de58c482ff662498d65d",
-      "coin": "ETH",
-      "ts": 1797482109
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
-      "whale": "0xd4c1f7e8d876c4749228d515473d36f919583d1d",
-      "coin": "BTC",
-      "ts": 1797482109
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
-      "whale": "0x9aa589355bf745db9784c8ef3c646360f11b58af",
-      "coin": "BTC",
-      "ts": 1797482109
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
       "whale": "0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d",
       "coin": "ETH",
       "ts": 1797519062
@@ -113,6 +83,42 @@
       "whale": "0x1116b5fcc070945062e8879841c29807db373d0d",
       "coin": "HYPE",
       "ts": 1797565919
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xd4c1f7e8d876c4749228d515473d36f919583d1d",
+      "coin": "ETH",
+      "ts": 1797589112
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0x7fdafde5cfb5465924316eced2d3715494c517d1",
+      "coin": "HYPE",
+      "ts": 1797589112
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0x7fdafde5cfb5465924316eced2d3715494c517d1",
+      "coin": "BTC",
+      "ts": 1797589112
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+      "coin": "ZEC",
+      "ts": 1797589112
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+      "coin": "BTC",
+      "ts": 1797589112
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xd4c1f7e8d876c4749228d515473d36f919583d1d",
+      "coin": "BTC",
+      "ts": 1797589112
     }
   ]
 }
