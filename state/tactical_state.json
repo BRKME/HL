@@ -1,9 +1,9 @@
 {
  "BTC": {
-  "last_verdict": "SHORT",
-  "last_action_verdict": "SHORT",
+  "last_verdict": "LONG",
+  "last_action_verdict": "LONG",
   "last_alert_ts": "2026-12-17T08:40:24.927989+00:00",
-  "last_change_ts": "2026-12-17T08:40:24.927989+00:00"
+  "last_change_ts": "2026-12-18T08:33:21.115686+00:00"
  },
  "ETH": {
   "last_verdict": "SHORT",
