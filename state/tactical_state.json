@@ -37,9 +37,9 @@
  },
  "MORPHO": {
   "last_verdict": "SHORT",
-  "last_action_verdict": null,
-  "last_alert_ts": "2026-12-10T10:33:19.661306+00:00",
-  "last_change_ts": "2026-12-18T23:43:35.519326+00:00"
+  "last_action_verdict": "SHORT",
+  "last_alert_ts": "2026-12-19T01:27:36.180616+00:00",
+  "last_change_ts": "2026-12-19T01:27:36.180616+00:00"
  },
  "TAO": {
   "last_verdict": "SHORT",
