@@ -54,7 +54,7 @@
   "last_change_ts": "2026-12-18T20:39:53.945640+00:00"
  },
  "LIT": {
-  "last_verdict": "SHORT",
+  "last_verdict": "WAIT",
   "last_action_verdict": "SHORT",
   "last_alert_ts": "2026-12-17T16:45:05.499663+00:00",
   "last_change_ts": "2026-12-17T16:45:05.499663+00:00"
