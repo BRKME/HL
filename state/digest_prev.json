@@ -1,7 +1,7 @@
 {
  "BTC": {
-  "verdict": "LONG",
-  "since": "2026-12-18"
+  "verdict": "SHORT",
+  "since": "2026-12-19"
  },
  "ETH": {
   "verdict": "SHORT",
@@ -12,8 +12,8 @@
   "since": "2026-12-17"
  },
  "NEAR": {
-  "verdict": "LONG",
-  "since": "2026-12-09"
+  "verdict": "SHORT",
+  "since": "2026-12-19"
  },
  "HYPE": {
   "verdict": "SHORT",
@@ -23,17 +23,13 @@
   "verdict": "SHORT",
   "since": "2026-12-06"
  },
- "MORPHO": {
-  "verdict": "SHORT",
-  "since": "2026-12-08"
- },
  "TAO": {
   "verdict": "SHORT",
   "since": "2026-12-17"
  },
  "ONDO": {
-  "verdict": "LONG",
-  "since": "2026-12-04"
+  "verdict": "SHORT",
+  "since": "2026-12-19"
  },
  "LIT": {
   "verdict": "SHORT",
