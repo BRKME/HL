@@ -48,13 +48,13 @@
   "last_change_ts": "2026-12-19T14:25:23.344137+00:00"
  },
  "ONDO": {
-  "last_verdict": "SHORT",
-  "last_action_verdict": "SHORT",
-  "last_alert_ts": "2026-12-18T20:39:53.945640+00:00",
-  "last_change_ts": "2026-12-18T20:39:53.945640+00:00"
+  "last_verdict": "LONG",
+  "last_action_verdict": "LONG",
+  "last_alert_ts": "2026-12-20T18:40:55.871569+00:00",
+  "last_change_ts": "2026-12-20T18:40:55.871569+00:00"
  },
  "LIT": {
-  "last_verdict": "WAIT",
+  "last_verdict": "SHORT",
   "last_action_verdict": "SHORT",
   "last_alert_ts": "2026-12-17T16:45:05.499663+00:00",
   "last_change_ts": "2026-12-17T16:45:05.499663+00:00"
