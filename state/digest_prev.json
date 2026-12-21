@@ -12,8 +12,8 @@
   "since": "2026-12-17"
  },
  "NEAR": {
-  "verdict": "SHORT",
-  "since": "2026-12-19"
+  "verdict": "LONG",
+  "since": "2026-12-21"
  },
  "HYPE": {
   "verdict": "SHORT",
@@ -23,12 +23,20 @@
   "verdict": "SHORT",
   "since": "2026-12-06"
  },
+ "MORPHO": {
+  "verdict": "SHORT",
+  "since": "2026-12-21"
+ },
  "TAO": {
   "verdict": "SHORT",
   "since": "2026-12-17"
  },
  "ONDO": {
+  "verdict": "LONG",
+  "since": "2026-12-21"
+ },
+ "LIT": {
   "verdict": "SHORT",
-  "since": "2026-12-19"
+  "since": "2026-12-21"
  }
 }
