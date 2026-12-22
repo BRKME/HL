@@ -49,9 +49,9 @@
  },
  "ONDO": {
   "last_verdict": "LONG",
-  "last_action_verdict": "LONG",
+  "last_action_verdict": null,
   "last_alert_ts": "2026-12-22T06:53:36.501711+00:00",
-  "last_change_ts": "2026-12-22T06:53:36.501711+00:00"
+  "last_change_ts": "2026-12-22T15:54:14.606916+00:00"
  },
  "LIT": {
   "last_verdict": "SHORT",
