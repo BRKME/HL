@@ -1,60 +1,6 @@
 {
   "entries": [
     {
-      "rule": "WHALE_CLUSTER",
-      "whale": "",
-      "coin": "BTC",
-      "ts": 1797885950
-    },
-    {
-      "rule": "WHALE_CLUSTER",
-      "whale": "",
-      "coin": "BTC",
-      "ts": 1797885950
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
-      "whale": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
-      "coin": "ETH",
-      "ts": 1797885950
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
-      "whale": "0x7fdafde5cfb5465924316eced2d3715494c517d1",
-      "coin": "BTC",
-      "ts": 1797885950
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
-      "whale": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
-      "coin": "BTC",
-      "ts": 1797885950
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
-      "whale": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
-      "coin": "ZEC",
-      "ts": 1797885950
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
-      "whale": "0xca4903c207a0df58bf37d4bc8bbc5210726f53c8",
-      "coin": "BTC",
-      "ts": 1797885950
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
-      "whale": "0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d",
-      "coin": "BTC",
-      "ts": 1797885950
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
-      "whale": "0x27c9fa86c91b84ddfa15de58c482ff662498d65d",
-      "coin": "BTC",
-      "ts": 1797885950
-    },
-    {
       "rule": "WHALE_NEW_OPEN",
       "whale": "0xd4c1f7e8d876c4749228d515473d36f919583d1d",
       "coin": "ETH",
@@ -113,6 +59,108 @@
       "whale": "0x27c9fa86c91b84ddfa15de58c482ff662498d65d",
       "coin": "TAO",
       "ts": 1797953517
+    },
+    {
+      "rule": "WHALE_CLUSTER",
+      "whale": "",
+      "coin": "ZEC",
+      "ts": 1797974054
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0x7fdafde5cfb5465924316eced2d3715494c517d1",
+      "coin": "ETH",
+      "ts": 1797974054
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
+      "coin": "ETH",
+      "ts": 1797974054
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
+      "coin": "ETH",
+      "ts": 1797974054
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xfb1898bb5955fdd11704e397104c6a0e0725eb17",
+      "coin": "ETH",
+      "ts": 1797974054
+    },
+    {
+      "rule": "WHALE_FLIP",
+      "whale": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
+      "coin": "BTC",
+      "ts": 1797974054
+    },
+    {
+      "rule": "WHALE_FLIP",
+      "whale": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
+      "coin": "BTC",
+      "ts": 1797974054
+    },
+    {
+      "rule": "WHALE_FLIP",
+      "whale": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
+      "coin": "ZEC",
+      "ts": 1797974054
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0x7fdafde5cfb5465924316eced2d3715494c517d1",
+      "coin": "BTC",
+      "ts": 1797974054
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
+      "coin": "ZEC",
+      "ts": 1797974054
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xca4903c207a0df58bf37d4bc8bbc5210726f53c8",
+      "coin": "BTC",
+      "ts": 1797974054
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xb695651daa495f59dd2725c6fe98322d8b51a92d",
+      "coin": "ZEC",
+      "ts": 1797974054
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+      "coin": "ZEC",
+      "ts": 1797974054
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
+      "coin": "ZEC",
+      "ts": 1797974054
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
+      "coin": "ZEC",
+      "ts": 1797974054
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xe867fbdad3291530e41530301ecb77693850c78e",
+      "coin": "BTC",
+      "ts": 1797974054
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d",
+      "coin": "ZEC",
+      "ts": 1797974054
     }
   ]
 }
