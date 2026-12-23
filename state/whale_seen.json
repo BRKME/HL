@@ -161,6 +161,30 @@
       "whale": "0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d",
       "coin": "ZEC",
       "ts": 1797974054
+    },
+    {
+      "rule": "WHALE_CLUSTER",
+      "whale": "",
+      "coin": "BTC",
+      "ts": 1798000983
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0x1116b5fcc070945062e8879841c29807db373d0d",
+      "coin": "BTC",
+      "ts": 1798000983
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xd6e56265890b76413d1d527eb9b75e334c0c5b42",
+      "coin": "HYPE",
+      "ts": 1798000983
+    },
+    {
+      "rule": "WHALE_NEW_OPEN",
+      "whale": "0xbf732ea04197942783e34730ed6e0f6099575d58",
+      "coin": "ZEC",
+      "ts": 1798000983
     }
   ]
 }
