@@ -13,20 +13,20 @@
     "0x7fdafde5cfb5465924316eced2d3715494c517d1": {
       "address": "0x7fdafde5cfb5465924316eced2d3715494c517d1",
       "first_seen_in_top_ms": 1779007621198,
-      "runs_in_top": 450,
-      "consecutive_in_top": 159,
+      "runs_in_top": 451,
+      "consecutive_in_top": 160,
       "last_rank": 2,
-      "last_seen_ms": 1798087734308,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
     "0xd47587702a91731dc1089b5db0932cf820151a91": {
       "address": "0xd47587702a91731dc1089b5db0932cf820151a91",
       "first_seen_in_top_ms": 1779007621198,
-      "runs_in_top": 476,
-      "consecutive_in_top": 4,
-      "last_rank": 27,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 477,
+      "consecutive_in_top": 5,
+      "last_rank": 28,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -53,10 +53,10 @@
     "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00": {
       "address": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
       "first_seen_in_top_ms": 1779007621198,
-      "runs_in_top": 435,
-      "consecutive_in_top": 157,
+      "runs_in_top": 436,
+      "consecutive_in_top": 158,
       "last_rank": 6,
-      "last_seen_ms": 1798087734308,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -83,10 +83,10 @@
     "0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5": {
       "address": "0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5",
       "first_seen_in_top_ms": 1779007621198,
-      "runs_in_top": 591,
-      "consecutive_in_top": 50,
-      "last_rank": 30,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 592,
+      "consecutive_in_top": 51,
+      "last_rank": 34,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -103,20 +103,20 @@
     "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66": {
       "address": "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
       "first_seen_in_top_ms": 1779007621198,
-      "runs_in_top": 755,
-      "consecutive_in_top": 82,
-      "last_rank": 33,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 756,
+      "consecutive_in_top": 83,
+      "last_rank": 31,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
     "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05": {
       "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
       "first_seen_in_top_ms": 1779007621198,
-      "runs_in_top": 542,
-      "consecutive_in_top": 20,
-      "last_rank": 29,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 543,
+      "consecutive_in_top": 21,
+      "last_rank": 27,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -153,12 +153,12 @@
     "0xa445a0a15b1d50fa0c4bfe6796d9447e0da5329d": {
       "address": "0xa445a0a15b1d50fa0c4bfe6796d9447e0da5329d",
       "first_seen_in_top_ms": 1779007621198,
-      "runs_in_top": 302,
-      "consecutive_in_top": 0,
-      "last_rank": 39,
-      "last_seen_ms": 1798059761108,
+      "runs_in_top": 303,
+      "consecutive_in_top": 1,
+      "last_rank": 50,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
-      "drop_off_announced": true
+      "drop_off_announced": false
     },
     "0xbf732ea04197942783e34730ed6e0f6099575d58": {
       "address": "0xbf732ea04197942783e34730ed6e0f6099575d58",
@@ -293,20 +293,20 @@
     "0x152e41f0b83e6cad4b5dc730c1d6279b7d67c9dc": {
       "address": "0x152e41f0b83e6cad4b5dc730c1d6279b7d67c9dc",
       "first_seen_in_top_ms": 1779007621198,
-      "runs_in_top": 408,
-      "consecutive_in_top": 15,
-      "last_rank": 49,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 409,
+      "consecutive_in_top": 16,
+      "last_rank": 47,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
     "0xaf0fdd39e5d92499b0ed9f68693da99c0ec1e92e": {
       "address": "0xaf0fdd39e5d92499b0ed9f68693da99c0ec1e92e",
       "first_seen_in_top_ms": 1779007621198,
-      "runs_in_top": 593,
-      "consecutive_in_top": 20,
-      "last_rank": 28,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 594,
+      "consecutive_in_top": 21,
+      "last_rank": 21,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -433,10 +433,10 @@
     "0x85ecf584f25db6f146718b86d493e33c5af72052": {
       "address": "0x85ecf584f25db6f146718b86d493e33c5af72052",
       "first_seen_in_top_ms": 1779007621198,
-      "runs_in_top": 243,
-      "consecutive_in_top": 1,
-      "last_rank": 38,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 244,
+      "consecutive_in_top": 2,
+      "last_rank": 36,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -453,10 +453,10 @@
     "0x399965e15d4e61ec3529cc98b7f7ebb93b733336": {
       "address": "0x399965e15d4e61ec3529cc98b7f7ebb93b733336",
       "first_seen_in_top_ms": 1779007621198,
-      "runs_in_top": 721,
-      "consecutive_in_top": 106,
-      "last_rank": 36,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 722,
+      "consecutive_in_top": 107,
+      "last_rank": 35,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -483,10 +483,10 @@
     "0xf517639a8872e756ac98d3c65507d2ebc25cc032": {
       "address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
       "first_seen_in_top_ms": 1779007621198,
-      "runs_in_top": 331,
-      "consecutive_in_top": 38,
-      "last_rank": 14,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 332,
+      "consecutive_in_top": 39,
+      "last_rank": 13,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -513,20 +513,20 @@
     "0xe867fbdad3291530e41530301ecb77693850c78e": {
       "address": "0xe867fbdad3291530e41530301ecb77693850c78e",
       "first_seen_in_top_ms": 1779050830608,
-      "runs_in_top": 631,
-      "consecutive_in_top": 10,
-      "last_rank": 18,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 632,
+      "consecutive_in_top": 11,
+      "last_rank": 16,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
     "0x03b9a189e2480d1e4c3007080b29f362282130fa": {
       "address": "0x03b9a189e2480d1e4c3007080b29f362282130fa",
       "first_seen_in_top_ms": 1779050830608,
-      "runs_in_top": 523,
-      "consecutive_in_top": 10,
-      "last_rank": 24,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 524,
+      "consecutive_in_top": 11,
+      "last_rank": 18,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -553,10 +553,10 @@
     "0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf": {
       "address": "0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf",
       "first_seen_in_top_ms": 1779050830608,
-      "runs_in_top": 431,
-      "consecutive_in_top": 159,
+      "runs_in_top": 432,
+      "consecutive_in_top": 160,
       "last_rank": 1,
-      "last_seen_ms": 1798087734308,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -603,20 +603,20 @@
     "0x7839e2f2c375dd2935193f2736167514efff9916": {
       "address": "0x7839e2f2c375dd2935193f2736167514efff9916",
       "first_seen_in_top_ms": 1779050830608,
-      "runs_in_top": 680,
-      "consecutive_in_top": 69,
-      "last_rank": 25,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 681,
+      "consecutive_in_top": 70,
+      "last_rank": 24,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
     "0x218a65e21eddeece7a9df38c6bbdd89f692b7da2": {
       "address": "0x218a65e21eddeece7a9df38c6bbdd89f692b7da2",
       "first_seen_in_top_ms": 1779074823526,
-      "runs_in_top": 299,
-      "consecutive_in_top": 34,
-      "last_rank": 5,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 300,
+      "consecutive_in_top": 35,
+      "last_rank": 7,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -733,10 +733,10 @@
     "0x9321d8117e73b0c79035f0e87debcfd8dbb1d75a": {
       "address": "0x9321d8117e73b0c79035f0e87debcfd8dbb1d75a",
       "first_seen_in_top_ms": 1779159369195,
-      "runs_in_top": 409,
-      "consecutive_in_top": 36,
-      "last_rank": 41,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 410,
+      "consecutive_in_top": 37,
+      "last_rank": 39,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -763,20 +763,20 @@
     "0xd6e56265890b76413d1d527eb9b75e334c0c5b42": {
       "address": "0xd6e56265890b76413d1d527eb9b75e334c0c5b42",
       "first_seen_in_top_ms": 1779202546530,
-      "runs_in_top": 131,
-      "consecutive_in_top": 10,
+      "runs_in_top": 132,
+      "consecutive_in_top": 11,
       "last_rank": 46,
-      "last_seen_ms": 1798087734308,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
     "0x519c721de735f7c9e6146d167852e60d60496a47": {
       "address": "0x519c721de735f7c9e6146d167852e60d60496a47",
       "first_seen_in_top_ms": 1779245794837,
-      "runs_in_top": 394,
-      "consecutive_in_top": 47,
-      "last_rank": 15,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 395,
+      "consecutive_in_top": 48,
+      "last_rank": 14,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -853,10 +853,10 @@
     "0xff4cd3826ecee12acd4329aada4a2d3419fc463c": {
       "address": "0xff4cd3826ecee12acd4329aada4a2d3419fc463c",
       "first_seen_in_top_ms": 1779289048776,
-      "runs_in_top": 403,
-      "consecutive_in_top": 154,
-      "last_rank": 12,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 404,
+      "consecutive_in_top": 155,
+      "last_rank": 11,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -963,10 +963,10 @@
     "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3": {
       "address": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
       "first_seen_in_top_ms": 1779349667544,
-      "runs_in_top": 800,
-      "consecutive_in_top": 67,
-      "last_rank": 32,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 801,
+      "consecutive_in_top": 68,
+      "last_rank": 30,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -1113,20 +1113,20 @@
     "0x0ddf9bae2af4b874b96d287a5ad42eb47138a902": {
       "address": "0x0ddf9bae2af4b874b96d287a5ad42eb47138a902",
       "first_seen_in_top_ms": 1779896090139,
-      "runs_in_top": 175,
-      "consecutive_in_top": 15,
+      "runs_in_top": 176,
+      "consecutive_in_top": 16,
       "last_rank": 37,
-      "last_seen_ms": 1798087734308,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
     "0x5f94a51948d2376ad34a6fadfa2544e651b74b96": {
       "address": "0x5f94a51948d2376ad34a6fadfa2544e651b74b96",
       "first_seen_in_top_ms": 1779918736764,
-      "runs_in_top": 392,
-      "consecutive_in_top": 21,
-      "last_rank": 42,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 393,
+      "consecutive_in_top": 22,
+      "last_rank": 40,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -1233,10 +1233,10 @@
     "0xfc667adba8d4837586078f4fdcdc29804337ca06": {
       "address": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
       "first_seen_in_top_ms": 1780504995506,
-      "runs_in_top": 454,
-      "consecutive_in_top": 1,
-      "last_rank": 13,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 455,
+      "consecutive_in_top": 2,
+      "last_rank": 12,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -1273,10 +1273,10 @@
     "0x6859da14835424957a1e6b397d8026b1d9ff7e1e": {
       "address": "0x6859da14835424957a1e6b397d8026b1d9ff7e1e",
       "first_seen_in_top_ms": 1780630236966,
-      "runs_in_top": 371,
-      "consecutive_in_top": 158,
-      "last_rank": 23,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 372,
+      "consecutive_in_top": 159,
+      "last_rank": 29,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -1323,20 +1323,20 @@
     "0x856c35038594767646266bc7fd68dc26480e910d": {
       "address": "0x856c35038594767646266bc7fd68dc26480e910d",
       "first_seen_in_top_ms": 1780714330749,
-      "runs_in_top": 592,
-      "consecutive_in_top": 56,
+      "runs_in_top": 593,
+      "consecutive_in_top": 57,
       "last_rank": 10,
-      "last_seen_ms": 1798087734308,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
     "0x6df99d59cdada18ade521e05edd5e6a2ec91b734": {
       "address": "0x6df99d59cdada18ade521e05edd5e6a2ec91b734",
       "first_seen_in_top_ms": 1780752379464,
-      "runs_in_top": 220,
-      "consecutive_in_top": 44,
-      "last_rank": 19,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 221,
+      "consecutive_in_top": 45,
+      "last_rank": 22,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -1344,11 +1344,11 @@
       "address": "0xd4c1f7e8d876c4749228d515473d36f919583d1d",
       "first_seen_in_top_ms": 1780765813238,
       "runs_in_top": 225,
-      "consecutive_in_top": 144,
+      "consecutive_in_top": 0,
       "last_rank": 45,
       "last_seen_ms": 1798087734308,
       "new_entrant_announced": true,
-      "drop_off_announced": false
+      "drop_off_announced": true
     },
     "0x091159a8106b077c13e89bc09701117e8b5f129a": {
       "address": "0x091159a8106b077c13e89bc09701117e8b5f129a",
@@ -1493,12 +1493,12 @@
     "0xd21d931890d27b6e7e2e668f27931e17698e90f1": {
       "address": "0xd21d931890d27b6e7e2e668f27931e17698e90f1",
       "first_seen_in_top_ms": 1781941676909,
-      "runs_in_top": 280,
-      "consecutive_in_top": 0,
-      "last_rank": 42,
-      "last_seen_ms": 1797885950108,
+      "runs_in_top": 281,
+      "consecutive_in_top": 1,
+      "last_rank": 45,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
-      "drop_off_announced": true
+      "drop_off_announced": false
     },
     "0xf605cd3adabbc3110bc3efb85ebe7be57590a527": {
       "address": "0xf605cd3adabbc3110bc3efb85ebe7be57590a527",
@@ -1533,10 +1533,10 @@
     "0x484bc1608211d0604bf70bae72792a56884562f8": {
       "address": "0x484bc1608211d0604bf70bae72792a56884562f8",
       "first_seen_in_top_ms": 1782147050537,
-      "runs_in_top": 257,
-      "consecutive_in_top": 8,
-      "last_rank": 31,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 258,
+      "consecutive_in_top": 9,
+      "last_rank": 43,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -1553,10 +1553,10 @@
     "0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0": {
       "address": "0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0",
       "first_seen_in_top_ms": 1782183330999,
-      "runs_in_top": 281,
-      "consecutive_in_top": 39,
-      "last_rank": 17,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 282,
+      "consecutive_in_top": 40,
+      "last_rank": 20,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -1573,10 +1573,10 @@
     "0x49e96e255ba418d08e66c35b588e2f2f3766e1d0": {
       "address": "0x49e96e255ba418d08e66c35b588e2f2f3766e1d0",
       "first_seen_in_top_ms": 1782200661594,
-      "runs_in_top": 375,
-      "consecutive_in_top": 1,
-      "last_rank": 21,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 376,
+      "consecutive_in_top": 2,
+      "last_rank": 19,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -1673,10 +1673,10 @@
     "0xca4903c207a0df58bf37d4bc8bbc5210726f53c8": {
       "address": "0xca4903c207a0df58bf37d4bc8bbc5210726f53c8",
       "first_seen_in_top_ms": 1782579975721,
-      "runs_in_top": 84,
-      "consecutive_in_top": 38,
-      "last_rank": 11,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 85,
+      "consecutive_in_top": 39,
+      "last_rank": 15,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -1703,10 +1703,10 @@
     "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae": {
       "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
       "first_seen_in_top_ms": 1782768214715,
-      "runs_in_top": 307,
-      "consecutive_in_top": 44,
+      "runs_in_top": 308,
+      "consecutive_in_top": 45,
       "last_rank": 3,
-      "last_seen_ms": 1798087734308,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -1783,10 +1783,10 @@
     "0x1116b5fcc070945062e8879841c29807db373d0d": {
       "address": "0x1116b5fcc070945062e8879841c29807db373d0d",
       "first_seen_in_top_ms": 1783046477034,
-      "runs_in_top": 134,
-      "consecutive_in_top": 31,
-      "last_rank": 40,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 135,
+      "consecutive_in_top": 32,
+      "last_rank": 38,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -2033,10 +2033,10 @@
     "0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d": {
       "address": "0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d",
       "first_seen_in_top_ms": 1783446988421,
-      "runs_in_top": 215,
-      "consecutive_in_top": 44,
-      "last_rank": 8,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 216,
+      "consecutive_in_top": 45,
+      "last_rank": 9,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -2053,10 +2053,10 @@
     "0xd1dd6d99c5fb5d31ff52eacce5046c7158859e85": {
       "address": "0xd1dd6d99c5fb5d31ff52eacce5046c7158859e85",
       "first_seen_in_top_ms": 1783505608264,
-      "runs_in_top": 195,
-      "consecutive_in_top": 1,
-      "last_rank": 48,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 196,
+      "consecutive_in_top": 2,
+      "last_rank": 49,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -2113,10 +2113,10 @@
     "0xcf90cfecf74e631feea816d02e757c0c8e895c0e": {
       "address": "0xcf90cfecf74e631feea816d02e757c0c8e895c0e",
       "first_seen_in_top_ms": 1783823332886,
-      "runs_in_top": 123,
-      "consecutive_in_top": 28,
-      "last_rank": 16,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 124,
+      "consecutive_in_top": 29,
+      "last_rank": 17,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -2784,11 +2784,11 @@
       "address": "0xe187055ff406f8cdf59fbae53ec20d4ecd9b771d",
       "first_seen_in_top_ms": 1786585397277,
       "runs_in_top": 13,
-      "consecutive_in_top": 2,
+      "consecutive_in_top": 0,
       "last_rank": 47,
       "last_seen_ms": 1798087734308,
       "new_entrant_announced": true,
-      "drop_off_announced": false
+      "drop_off_announced": true
     },
     "0xb07856ebcb6b37967eaf7c4b4e64dcce28c6de15": {
       "address": "0xb07856ebcb6b37967eaf7c4b4e64dcce28c6de15",
@@ -3433,10 +3433,10 @@
     "0xdf6097a9e585e3d72556d19fa147562ffef5d3c7": {
       "address": "0xdf6097a9e585e3d72556d19fa147562ffef5d3c7",
       "first_seen_in_top_ms": 1790526057893,
-      "runs_in_top": 44,
-      "consecutive_in_top": 1,
-      "last_rank": 26,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 45,
+      "consecutive_in_top": 2,
+      "last_rank": 25,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -3813,10 +3813,10 @@
     "0xb695651daa495f59dd2725c6fe98322d8b51a92d": {
       "address": "0xb695651daa495f59dd2725c6fe98322d8b51a92d",
       "first_seen_in_top_ms": 1792274225156,
-      "runs_in_top": 45,
-      "consecutive_in_top": 44,
-      "last_rank": 7,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 46,
+      "consecutive_in_top": 45,
+      "last_rank": 4,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -3974,11 +3974,11 @@
       "address": "0xbfc79c444c41a74516bf31237ebf586a231480b4",
       "first_seen_in_top_ms": 1793751658811,
       "runs_in_top": 106,
-      "consecutive_in_top": 6,
+      "consecutive_in_top": 0,
       "last_rank": 50,
       "last_seen_ms": 1798087734308,
       "new_entrant_announced": true,
-      "drop_off_announced": false
+      "drop_off_announced": true
     },
     "0xf7f8baf2197adf0c7e1725721f14ce1d53fd770c": {
       "address": "0xf7f8baf2197adf0c7e1725721f14ce1d53fd770c",
@@ -4013,10 +4013,10 @@
     "0x4ba3979955f52158c0e4e3378b18985475182ce2": {
       "address": "0x4ba3979955f52158c0e4e3378b18985475182ce2",
       "first_seen_in_top_ms": 1794111556530,
-      "runs_in_top": 55,
-      "consecutive_in_top": 44,
-      "last_rank": 22,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 56,
+      "consecutive_in_top": 45,
+      "last_rank": 26,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -4043,10 +4043,10 @@
     "0x4c78a97cef589b01bb91dbf893fffa14243d2444": {
       "address": "0x4c78a97cef589b01bb91dbf893fffa14243d2444",
       "first_seen_in_top_ms": 1794775636645,
-      "runs_in_top": 16,
-      "consecutive_in_top": 1,
-      "last_rank": 44,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 17,
+      "consecutive_in_top": 2,
+      "last_rank": 41,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -4063,20 +4063,20 @@
     "0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9": {
       "address": "0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9",
       "first_seen_in_top_ms": 1795223009513,
-      "runs_in_top": 61,
-      "consecutive_in_top": 49,
-      "last_rank": 20,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 62,
+      "consecutive_in_top": 50,
+      "last_rank": 23,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
     "0x024294c53a69c1e6b39810b3fac87385752fffa1": {
       "address": "0x024294c53a69c1e6b39810b3fac87385752fffa1",
       "first_seen_in_top_ms": 1795463264682,
-      "runs_in_top": 31,
-      "consecutive_in_top": 1,
-      "last_rank": 9,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 32,
+      "consecutive_in_top": 2,
+      "last_rank": 5,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -4103,10 +4103,10 @@
     "0xda3768e9299e1fd81708ec030dac5ea37125f7b5": {
       "address": "0xda3768e9299e1fd81708ec030dac5ea37125f7b5",
       "first_seen_in_top_ms": 1796018482651,
-      "runs_in_top": 8,
-      "consecutive_in_top": 1,
-      "last_rank": 34,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 9,
+      "consecutive_in_top": 2,
+      "last_rank": 33,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -4153,10 +4153,10 @@
     "0xba5d9cc840745aeeeeedac5712e32f13ab8ea352": {
       "address": "0xba5d9cc840745aeeeeedac5712e32f13ab8ea352",
       "first_seen_in_top_ms": 1796983074915,
-      "runs_in_top": 33,
-      "consecutive_in_top": 9,
-      "last_rank": 39,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 34,
+      "consecutive_in_top": 10,
+      "last_rank": 44,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -4183,20 +4183,20 @@
     "0xdf954bbe619273a56e0cfa90dad8382195dc7d72": {
       "address": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
       "first_seen_in_top_ms": 1797217856406,
-      "runs_in_top": 30,
-      "consecutive_in_top": 30,
-      "last_rank": 4,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 31,
+      "consecutive_in_top": 31,
+      "last_rank": 8,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
     "0xfb1898bb5955fdd11704e397104c6a0e0725eb17": {
       "address": "0xfb1898bb5955fdd11704e397104c6a0e0725eb17",
       "first_seen_in_top_ms": 1797217856406,
-      "runs_in_top": 30,
-      "consecutive_in_top": 30,
-      "last_rank": 35,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 31,
+      "consecutive_in_top": 31,
+      "last_rank": 42,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -4213,10 +4213,10 @@
     "0x0a776abbaae0e2161d0e131f57e605efbea4b99b": {
       "address": "0x0a776abbaae0e2161d0e131f57e605efbea4b99b",
       "first_seen_in_top_ms": 1797652059245,
-      "runs_in_top": 18,
-      "consecutive_in_top": 18,
-      "last_rank": 43,
-      "last_seen_ms": 1798087734308,
+      "runs_in_top": 19,
+      "consecutive_in_top": 19,
+      "last_rank": 48,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
@@ -4253,10 +4253,10 @@
     "0x8f3c142fb2126d855ad1ef6c13376c7a687d33a6": {
       "address": "0x8f3c142fb2126d855ad1ef6c13376c7a687d33a6",
       "first_seen_in_top_ms": 1797825190018,
-      "runs_in_top": 9,
-      "consecutive_in_top": 0,
-      "last_rank": 28,
-      "last_seen_ms": 1798059761108,
+      "runs_in_top": 10,
+      "consecutive_in_top": 1,
+      "last_rank": 32,
+      "last_seen_ms": 1798125823636,
       "new_entrant_announced": true,
       "drop_off_announced": false
     },
