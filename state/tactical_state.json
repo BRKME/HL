@@ -7,9 +7,9 @@
  },
  "ETH": {
   "last_verdict": "SHORT",
-  "last_action_verdict": null,
-  "last_alert_ts": "2026-12-17T01:29:10.528895+00:00",
-  "last_change_ts": "2026-12-24T17:16:58.775323+00:00"
+  "last_action_verdict": "SHORT",
+  "last_alert_ts": "2026-12-24T17:22:32.641027+00:00",
+  "last_change_ts": "2026-12-24T17:22:32.641027+00:00"
  },
  "ZEC": {
   "last_verdict": "SHORT",
@@ -36,10 +36,10 @@
   "last_change_ts": "2026-12-05T21:57:30.963662+00:00"
  },
  "MORPHO": {
-  "last_verdict": "LONG",
-  "last_action_verdict": "LONG",
+  "last_verdict": "SHORT",
+  "last_action_verdict": "SHORT",
   "last_alert_ts": "2026-12-24T09:03:16.024931+00:00",
-  "last_change_ts": "2026-12-24T09:03:16.024931+00:00"
+  "last_change_ts": "2026-12-24T17:22:32.641027+00:00"
  },
  "TAO": {
   "last_verdict": "SHORT",
@@ -48,10 +48,10 @@
   "last_change_ts": "2026-12-23T11:41:35.774825+00:00"
  },
  "ONDO": {
-  "last_verdict": "LONG",
-  "last_action_verdict": "LONG",
+  "last_verdict": "SHORT",
+  "last_action_verdict": "SHORT",
   "last_alert_ts": "2026-12-24T09:03:16.024931+00:00",
-  "last_change_ts": "2026-12-24T09:03:16.024931+00:00"
+  "last_change_ts": "2026-12-24T17:22:32.641027+00:00"
  },
  "LIT": {
   "last_verdict": "SHORT",
