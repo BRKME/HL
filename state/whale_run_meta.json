@@ -1,8 +1,8 @@
 {
-  "last_run_ts": "2026-12-26T04:31:05.013858+00:00",
+  "last_run_ts": "2026-12-26T14:39:37.819887+00:00",
   "candidate_count": 50,
-  "new_fills": 12566,
-  "scored_whales": 13,
-  "signals_emitted": 2,
+  "new_fills": 12008,
+  "scored_whales": 14,
+  "signals_emitted": 1,
   "status": "ok"
 }

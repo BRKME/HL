@@ -3,24 +3,6 @@
     {
       "rule": "WHALE_CLUSTER",
       "whale": "",
-      "coin": "BTC",
-      "ts": 1798173231
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
-      "whale": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
-      "coin": "BTC",
-      "ts": 1798173231
-    },
-    {
-      "rule": "WHALE_NEW_OPEN",
-      "whale": "0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d",
-      "coin": "ZEC",
-      "ts": 1798173231
-    },
-    {
-      "rule": "WHALE_CLUSTER",
-      "whale": "",
       "coin": "ETH",
       "ts": 1798212434
     },
@@ -131,6 +113,12 @@
       "whale": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
       "coin": "BTC",
       "ts": 1798259465
+    },
+    {
+      "rule": "WHALE_CLUSTER",
+      "whale": "",
+      "coin": "BTC",
+      "ts": 1798295977
     }
   ]
 }
