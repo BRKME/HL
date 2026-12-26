@@ -119,6 +119,18 @@
       "whale": "0x7fdafde5cfb5465924316eced2d3715494c517d1",
       "coin": "HYPE",
       "ts": 1798232713
+    },
+    {
+      "rule": "WHALE_FLIP",
+      "whale": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
+      "coin": "BTC",
+      "ts": 1798259465
+    },
+    {
+      "rule": "WHALE_FLIP",
+      "whale": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
+      "coin": "BTC",
+      "ts": 1798259465
     }
   ]
 }
