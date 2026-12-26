@@ -12,7 +12,7 @@
   "last_change_ts": "2026-12-24T17:22:32.641027+00:00"
  },
  "ZEC": {
-  "last_verdict": "WAIT",
+  "last_verdict": "SHORT",
   "last_action_verdict": "SHORT",
   "last_alert_ts": "2026-12-22T21:36:48.808026+00:00",
   "last_change_ts": "2026-12-22T21:36:48.808026+00:00"
@@ -30,7 +30,7 @@
   "last_change_ts": "2026-12-25T06:05:38.944574+00:00"
  },
  "ASTER": {
-  "last_verdict": "SHORT",
+  "last_verdict": "WAIT",
   "last_action_verdict": "SHORT",
   "last_alert_ts": "2026-12-05T13:33:35.515569+00:00",
   "last_change_ts": "2026-12-05T21:57:30.963662+00:00"
