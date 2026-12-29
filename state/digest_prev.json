@@ -7,14 +7,6 @@
   "verdict": "SHORT",
   "since": "2026-12-09"
  },
- "ZEC": {
-  "verdict": "SHORT",
-  "since": "2026-12-26"
- },
- "NEAR": {
-  "verdict": "LONG",
-  "since": "2026-12-28"
- },
  "ASTER": {
   "verdict": "SHORT",
   "since": "2026-12-06"
@@ -25,10 +17,6 @@
  },
  "TAO": {
   "verdict": "SHORT",
-  "since": "2026-12-28"
- },
- "ONDO": {
-  "verdict": "LONG",
   "since": "2026-12-28"
  },
  "LIT": {
