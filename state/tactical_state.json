@@ -13,9 +13,9 @@
  },
  "ZEC": {
   "last_verdict": "LONG",
-  "last_action_verdict": null,
-  "last_alert_ts": "2026-12-29T21:24:41.608870+00:00",
-  "last_change_ts": "2026-12-30T02:43:16.193397+00:00"
+  "last_action_verdict": "LONG",
+  "last_alert_ts": "2026-12-30T12:03:59.113677+00:00",
+  "last_change_ts": "2026-12-30T12:03:59.113677+00:00"
  },
  "NEAR": {
   "last_verdict": "SHORT",
@@ -42,16 +42,16 @@
   "last_change_ts": "2026-12-24T17:22:32.641027+00:00"
  },
  "TAO": {
-  "last_verdict": "SHORT",
-  "last_action_verdict": "SHORT",
-  "last_alert_ts": "2026-12-23T02:39:58.049244+00:00",
-  "last_change_ts": "2026-12-23T11:41:35.774825+00:00"
+  "last_verdict": "LONG",
+  "last_action_verdict": "LONG",
+  "last_alert_ts": "2026-12-30T12:03:59.113677+00:00",
+  "last_change_ts": "2026-12-30T12:03:59.113677+00:00"
  },
  "ONDO": {
   "last_verdict": "LONG",
-  "last_action_verdict": null,
-  "last_alert_ts": "2026-12-29T21:24:41.608870+00:00",
-  "last_change_ts": "2026-12-30T02:43:16.193397+00:00"
+  "last_action_verdict": "LONG",
+  "last_alert_ts": "2026-12-30T12:03:59.113677+00:00",
+  "last_change_ts": "2026-12-30T12:03:59.113677+00:00"
  },
  "LIT": {
   "last_verdict": "SHORT",
