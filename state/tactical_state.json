@@ -13,9 +13,9 @@
  },
  "ZEC": {
   "last_verdict": "LONG",
-  "last_action_verdict": "LONG",
+  "last_action_verdict": null,
   "last_alert_ts": "2026-12-29T21:24:41.608870+00:00",
-  "last_change_ts": "2026-12-29T21:24:41.608870+00:00"
+  "last_change_ts": "2026-12-30T02:43:16.193397+00:00"
  },
  "NEAR": {
   "last_verdict": "SHORT",
@@ -49,9 +49,9 @@
  },
  "ONDO": {
   "last_verdict": "LONG",
-  "last_action_verdict": "LONG",
+  "last_action_verdict": null,
   "last_alert_ts": "2026-12-29T21:24:41.608870+00:00",
-  "last_change_ts": "2026-12-29T21:24:41.608870+00:00"
+  "last_change_ts": "2026-12-30T02:43:16.193397+00:00"
  },
  "LIT": {
   "last_verdict": "SHORT",
