@@ -1,9 +1,9 @@
 {
  "BTC": {
   "last_verdict": "SHORT",
-  "last_action_verdict": null,
-  "last_alert_ts": "2026-12-18T16:24:30.650804+00:00",
-  "last_change_ts": "2026-12-31T01:04:13.597034+00:00"
+  "last_action_verdict": "SHORT",
+  "last_alert_ts": "2026-12-31T01:10:24.629640+00:00",
+  "last_change_ts": "2026-12-31T01:10:24.629640+00:00"
  },
  "ETH": {
   "last_verdict": "SHORT",
@@ -13,9 +13,9 @@
  },
  "ZEC": {
   "last_verdict": "LONG",
-  "last_action_verdict": null,
-  "last_alert_ts": "2026-12-30T12:03:59.113677+00:00",
-  "last_change_ts": "2026-12-30T19:35:43.233555+00:00"
+  "last_action_verdict": "LONG",
+  "last_alert_ts": "2026-12-31T01:10:24.629640+00:00",
+  "last_change_ts": "2026-12-31T01:10:24.629640+00:00"
  },
  "NEAR": {
   "last_verdict": "SHORT",
@@ -24,7 +24,7 @@
   "last_change_ts": "2026-12-23T11:41:35.774825+00:00"
  },
  "HYPE": {
-  "last_verdict": "SHORT",
+  "last_verdict": "WAIT",
   "last_action_verdict": null,
   "last_alert_ts": "2026-12-24T23:08:33.739125+00:00",
   "last_change_ts": "2026-12-25T06:05:38.944574+00:00"
@@ -43,15 +43,15 @@
  },
  "TAO": {
   "last_verdict": "LONG",
-  "last_action_verdict": null,
-  "last_alert_ts": "2026-12-30T12:03:59.113677+00:00",
-  "last_change_ts": "2026-12-30T19:35:43.233555+00:00"
+  "last_action_verdict": "LONG",
+  "last_alert_ts": "2026-12-31T01:10:24.629640+00:00",
+  "last_change_ts": "2026-12-31T01:10:24.629640+00:00"
  },
  "ONDO": {
   "last_verdict": "LONG",
-  "last_action_verdict": null,
-  "last_alert_ts": "2026-12-30T12:03:59.113677+00:00",
-  "last_change_ts": "2026-12-30T19:35:43.233555+00:00"
+  "last_action_verdict": "LONG",
+  "last_alert_ts": "2026-12-31T01:10:24.629640+00:00",
+  "last_change_ts": "2026-12-31T01:10:24.629640+00:00"
  },
  "LIT": {
   "last_verdict": "SHORT",
