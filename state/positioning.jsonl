@@ -1063,3 +1063,13 @@
 {"ts_ms": 1798560000000, "coin": "TAO", "accounts_ratio": 2.68, "top_pos_ratio": 0.840314355954971}
 {"ts_ms": 1798560000000, "coin": "ONDO", "accounts_ratio": 1.13, "top_pos_ratio": 0.849298317250865}
 {"ts_ms": 1798560000000, "coin": "LIT", "accounts_ratio": 1.29, "top_pos_ratio": 0.9641034698708041}
+{"ts_ms": 1798646400000, "coin": "BTC", "accounts_ratio": 1.43, "top_pos_ratio": 0.9867873876663774}
+{"ts_ms": 1798646400000, "coin": "ETH", "accounts_ratio": 1.66, "top_pos_ratio": 0.955308576086002}
+{"ts_ms": 1798646400000, "coin": "ZEC", "accounts_ratio": 0.53, "top_pos_ratio": 1.1572461105177858}
+{"ts_ms": 1798646400000, "coin": "NEAR", "accounts_ratio": 1.07, "top_pos_ratio": 0.9566806308017825}
+{"ts_ms": 1798646400000, "coin": "HYPE", "accounts_ratio": 1.96, "top_pos_ratio": 0.9614687920973163}
+{"ts_ms": 1798646400000, "coin": "ASTER", "accounts_ratio": 1.45, "top_pos_ratio": 0.9903618015536805}
+{"ts_ms": 1798646400000, "coin": "MORPHO", "accounts_ratio": 0.98, "top_pos_ratio": 1.11769246946478}
+{"ts_ms": 1798646400000, "coin": "TAO", "accounts_ratio": 2.74, "top_pos_ratio": 0.8755109170400579}
+{"ts_ms": 1798646400000, "coin": "ONDO", "accounts_ratio": 1.12, "top_pos_ratio": 0.8592302595691367}
+{"ts_ms": 1798646400000, "coin": "LIT", "accounts_ratio": 1.02, "top_pos_ratio": 1.0000386456825157}
