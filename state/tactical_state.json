@@ -12,16 +12,16 @@
   "last_change_ts": "2026-12-24T17:22:32.641027+00:00"
  },
  "ZEC": {
-  "last_verdict": "LONG",
+  "last_verdict": "WAIT",
   "last_action_verdict": null,
   "last_alert_ts": "2027-01-01T07:22:27.621190+00:00",
   "last_change_ts": "2027-01-01T16:43:47.722529+00:00"
  },
  "NEAR": {
   "last_verdict": "SHORT",
-  "last_action_verdict": null,
-  "last_alert_ts": "2026-12-23T11:41:35.774825+00:00",
-  "last_change_ts": "2027-01-01T16:43:47.722529+00:00"
+  "last_action_verdict": "SHORT",
+  "last_alert_ts": "2027-01-01T16:50:25.490207+00:00",
+  "last_change_ts": "2027-01-01T16:50:25.490207+00:00"
  },
  "HYPE": {
   "last_verdict": "WAIT",
@@ -42,7 +42,7 @@
   "last_change_ts": "2026-12-24T17:22:32.641027+00:00"
  },
  "TAO": {
-  "last_verdict": "WAIT",
+  "last_verdict": "SHORT",
   "last_action_verdict": "SHORT",
   "last_alert_ts": "2026-12-31T23:47:36.513243+00:00",
   "last_change_ts": "2026-12-31T23:47:36.513243+00:00"
