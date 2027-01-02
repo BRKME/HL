@@ -15,10 +15,6 @@
   "verdict": "SHORT",
   "since": "2026-12-30"
  },
- "HYPE": {
-  "verdict": "LONG",
-  "since": "2026-12-31"
- },
  "ASTER": {
   "verdict": "SHORT",
   "since": "2026-12-06"
@@ -28,8 +24,12 @@
   "since": "2026-12-21"
  },
  "TAO": {
-  "verdict": "SHORT",
-  "since": "2026-12-28"
+  "verdict": "LONG",
+  "since": "2027-01-02"
+ },
+ "ONDO": {
+  "verdict": "LONG",
+  "since": "2027-01-02"
  },
  "LIT": {
   "verdict": "SHORT",
