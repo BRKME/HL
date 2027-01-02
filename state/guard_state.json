@@ -1,4 +1,6 @@
 {
- "last_regime": "BEAR",
- "flip_streak": {}
+ "last_regime": "TRANSITION",
+ "flip_streak": {
+  "ETH": 1
+ }
 }
